@@ -84,3 +84,8 @@ Cara ini biasa digunakan jika Anda ingin memperoleh skema lengkap (termasuk dumm
    php artisan serve
    ```
 6. Buka browser dan kunjungi: **[http://localhost:8000](http://localhost:8000)**
+
+   
+## Pembuat
+Nama: Melati Nur Sabila
+NIM: [240180044]
